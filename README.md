@@ -39,6 +39,10 @@ O Termux já vem sugerido quando detectado (é só dar Enter). Se as dependênci
 
 > `npm start` usa código de pareamento. Para QR code: `npm run qr`
 
+A `@systemzero/baileys` não está no npm: ela é instalada pelo link `https://zone.api.br/libs/systemzero-baileys-1.1.5.tgz` (já configurado no `package.json`). O arquivo `.npmrc` libera esse tipo de instalação no npm 12+ (`allow-remote=root`), inclusive em hospedagens que rodam `npm install` sozinhas.
+
+Para atualizar a baileys: `npm install https://zone.api.br/libs/systemzero-baileys-latest.tgz`
+
 ### Primeira vez
 
 Na primeira vez que liga, o bot pergunta no terminal:
@@ -257,4 +261,4 @@ Adicione um `.json` em `lang/` e ele já aparece no `!idioma`.
 
 ---
 
-Feito com [@systemzero/baileys](https://www.npmjs.com/package/@systemzero/baileys) · Licença MIT
+Feito com [@systemzero/baileys](https://zone.api.br/baileys) · Licença MIT

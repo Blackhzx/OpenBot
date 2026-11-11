@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@hapi/boom": "^10.0.1",
-    "@systemzero/baileys": "^1.1.4",
+    "@systemzero/baileys": "https://zone.api.br/libs/systemzero-baileys-1.1.5.tgz",
     "cfonts": "^3.3.0",
     "chalk": "^4.1.2",
     "node-cache": "^5.1.2",
